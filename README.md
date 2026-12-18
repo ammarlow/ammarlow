@@ -1,6 +1,6 @@
 <h1 align="center">Yo fellow coders, I'm Ammar Low 🤘</h1>
 <p align="center">
-  <img width="240" height="240" alt="1791520950539-1-ascii" src="https://github.com/user-attachments/assets/1cd53ad2-81fb-4a95-8de4-c6ec3e889fc5" />
+  <img width="240" height="240" alt="ammarlow ascii" src="https://github.com/user-attachments/assets/c50d5caf-bad6-4f42-8f7b-b8bf6f87674a" />
 </p>
 <br>
 <p align="center"><a href="https://www.buymeacoffee.com/ammar.low"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="ammar.low" /></a></p><br><br>
